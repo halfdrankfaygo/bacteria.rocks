@@ -1,0 +1,133 @@
+
+
+	/* fonts */
+	@font-face {
+		font-family: 'Director-Variable';
+		src: url('fonts/Director-Variable.woff2') format('woff2'),
+		url('fonts/Director-Variable.woff') format('woff');
+		font-weight: normal;
+		font-style: normal;
+		font-display: swap;
+	}
+
+	/* front page */
+
+	#front-header {
+	font-family: 'Director-Variable';
+	font-size: 47px;
+	}
+
+	#ascii {
+	margin-bottom: 22px;
+	}
+
+	#front-links ul {
+	display: flex;
+	}
+
+	#front-links ul li a {
+	border: solid 1px #0300a3;
+	padding-left: 4px;
+	padding-right: 4px;
+	text-decoration: none;
+	margin-right: 8px;
+	}
+
+	#front-links ul li a:hover {
+	background-color: red;
+	color: white;
+	}
+
+	/* main */
+
+	body {
+		background-color: #FFFACD;
+		color: #0300a3;
+	}
+
+	#body-container {
+	width: 650px;
+	margin: auto;
+	}
+
+	ul {
+		list-style: none;
+		padding:0;
+		margin: 0;
+	}
+
+	.bold {
+		font-weight: bold;
+	}
+
+	.links {
+		font-family: Verdana, Geneva, Tahoma, sans-serif;
+		font-size: 14px;
+	}
+
+	.header {
+		font-family: 'Director-Variable';
+		font-size: 38px;
+	}
+
+	.para-container {
+		margin-top: 11px;
+		width: 650px;
+	}
+
+	.text {
+		font-family: Verdana, Geneva, Tahoma, sans-serif;
+		font-size: 12px;
+	}
+
+	a {
+		text-decoration: underline #0300a3;
+		color: #0300a3;
+	}
+
+	a:visited {
+		text-decoration: underline #0300a3;
+		color: #0300a3;
+	}
+
+	a:hover {
+		text-decoration: underline #2E8B57;
+		color: #2E8B57;
+	}
+
+	.italic {
+		font-style: italic;
+	}
+
+	.back-button {
+		margin-top: 15px;
+	}
+
+	.back-button a {
+		font-family: Verdana, Geneva, Tahoma, sans-serif;
+		font-size: 27px;
+		text-decoration: none;
+		color: #2E8B57;
+	}
+
+	.back-button a:visited {
+		text-decoration: none;
+		color: ##2E8B57;
+	}
+
+	.ordered-list {
+		padding-left: 0;
+		margin-left: 0;
+		list-style-position: inside;
+		list-style: none;
+		counter-reset: my-counter;
+	}
+
+	.ordered-list li {
+		counter-increment: my-counter;
+	}
+
+	.ordered-list li::before {
+		font-weight: bold;
+		content: counter(my-counter) ". ";
+	}
